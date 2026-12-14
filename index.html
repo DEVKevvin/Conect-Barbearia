@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conect Barbearia | Agende seu horário</title>
+<link rel="icon" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="#"><img src="logo.jpg" alt="Conect Barbershop"></a>
+  <div><a href="#servicos">Serviços</a><a href="#espaco">O espaço</a><a href="#avaliacoes">Avaliações</a><a href="#local">Localização</a></div>
+  <button class="gold" onclick="iniciar()">Agendar horário →</button>
+</nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag">Barbearia em Ferraz de Vasconcelos</span>
+    <h1>Seu estilo.<br><em>Do seu jeito.</em></h1>
+    <p>Cuidado de verdade, bons profissionais e aquele visual que combina com você.</p>
+    <div class="acoes">
+      <button class="gold" onclick="iniciar()">Agendar horário →</button>
+      <a class="btn" href="tel:+5511966265557">Ligar</a>
+      <a class="btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Brasil,+1190,+Ferraz+de+Vasconcelos+SP">Rotas</a>
+      <a class="btn" target="_blank" href="https://wa.me/5511966265557">WhatsApp</a>
+    </div>
+    <a href="#avaliacoes"><span style="color:var(--g)">★★★★★</span> <b>5,0</b> | 185 avaliações no Google →</a>
+  </div>
+  <div class="arte">
+    <div class="quadro"><img class="logo" src="logo.jpg" alt="Logo Conect Barbershop"></div>
+    <div class="selo">CONECT<br>BARBER SHOP</div>
+  </div>
+</header>
+
+<div class="faixa"><span>✂ Atendimento com hora marcada</span><span>☆ 5,0 no Google, 185 avaliações</span><span>⌖ Ferraz de Vasconcelos, SP</span></div>
+
+<main>
+  <div class="w" style="padding-block:0"><section id="fluxo" class="box" hidden aria-live="polite"></section><div id="meu"></div></div>
+
+  <section class="w" id="servicos">
+    <span class="tag">Cuidado completo</span>
+    <h2>Encontre seu <em>estilo.</em></h2>
+    <p>Do corte clássico aos cuidados especiais: escolha o que combina com você.</p>
+    <div class="cols" id="lista"></div>
+  </section>
+
+  <section class="claro" id="espaco">
+    <div class="w">
+      <span class="tag">Nosso espaço</span>
+      <h2>Um lugar feito <em>pra você.</em></h2>
+      <p>Em breve, fotos do espaço e dos trabalhos da Conect.</p>
+      <div class="fotos" id="fotos"></div>
+    </div>
+  </section>
+
+  <section class="w" id="avaliacoes">
+    <span class="tag">Avaliações no Google</span>
+    <h2>Quem vem, <em>recomenda.</em></h2>
+    <div class="revs">
+      <blockquote>“Tratamento de qualidade, preços acessíveis para todos e um ótimo ambiente.”</blockquote>
+      <blockquote>“Serviço de primeira, profissionais capacitados e espaço muito bom”</blockquote>
+      <blockquote>“Corto o cabelo aqui há algum tempo e sempre tenho uma boa experiência.”</blockquote>
+    </div>
+  </section>
+
+  <section class="ouro" id="local">
+    <div class="w duo">
+      <div>
+        <span class="tag">Chega mais</span>
+        <h2>Estamos por<br><em>perto.</em></h2>
+        <p>Av. Brasil, 1190<br>Sítio Paredão, Ferraz de Vasconcelos<br>SP, 08501-000<br>(11) 96626-5557</p>
+        <p id="hor"></p>
+        <div class="acoes">
+          <a class="btn escuro" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Brasil,+1190,+Ferraz+de+Vasconcelos+SP">Rotas →</a>
+          <a class="btn" target="_blank" href="https://wa.me/5511966265557">WhatsApp</a>
+        </div>
+      </div>
+      <iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Av.+Brasil,+1190,+Ferraz+de+Vasconcelos+SP&output=embed"></iframe>
+    </div>
+  </section>
+
+  <div class="w" style="padding-block:0"><section id="painel" class="box" hidden></section></div>
+</main>
+
+<footer>
+  <img src="logo.jpg" alt="Conect Barbershop">
+  <p>LGPD: usamos seu nome e WhatsApp apenas para o agendamento. Para excluir seus dados, fale com a barbearia.</p>
+  <button onclick="painel()">Área do dono</button>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
